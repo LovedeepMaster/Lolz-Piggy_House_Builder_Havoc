@@ -1,9 +1,9 @@
 const cacheName = "DefaultCompany-GameCloud_Task-1.0";
 const contentToCache = [
-    "Build/Builds.loader.js",
-    "Build/Builds.framework.js.br",
-    "Build/Builds.data.br",
-    "Build/Builds.wasm.br",
+    "Build/1.loader.js",
+    "Build/1.framework.js.unityweb",
+    "Build/1.data.unityweb",
+    "Build/1.wasm.unityweb",
     "TemplateData/style.css"
 
 ];
